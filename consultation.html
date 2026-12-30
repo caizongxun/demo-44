@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sage-meadow">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Walk — Rowan & Loam</title>
+  <meta name="description" content="Rowan &amp; Loam — Ecological landscape architecture, basalt hardscaping, and Pacific Northwest native gardens in Portland, OR.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cousine:wght@400;700&family=Epilogue:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("rl_theme_v1");
+        if (t === "sage-meadow" || t === "terracotta-dry" || t === "night-garden") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="utility-strip">
+    <div class="container utility-inner">
+      <span class="zone-meta mono">USDA Zone 8b · Portland, OR · Design-Build</span>
+      <div class="theme-pills" role="group" aria-label="Garden color theme">
+        <button type="button" class="theme-btn" data-theme-pick="sage-meadow" aria-pressed="true"><span class="swatch-dot dot-meadow" aria-hidden="true"></span>Meadow</button>
+        <button type="button" class="theme-btn" data-theme-pick="terracotta-dry" aria-pressed="false"><span class="swatch-dot dot-terracotta" aria-hidden="true"></span>Terracotta</button>
+        <button type="button" class="theme-btn" data-theme-pick="night-garden" aria-pressed="false"><span class="swatch-dot dot-night" aria-hidden="true"></span>Nightshade</button>
+      </div>
+    </div>
+  </div>
+  <header class="main-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Rowan and Loam Home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-text">
+          <span class="brand-name">Rowan &amp; Loam</span>
+          <span class="brand-sub">Landscape Architecture · Native Grounds</span>
+        </span>
+      </a>
+      <nav class="page-nav" aria-label="Primary pages">
+        <a href="index.html"><span class="nav-idx">01</span>Overview</a>
+        <a href="planner.html"><span class="nav-idx">02</span>Garden Planner</a>
+        <a href="consultation.html" aria-current="page"><span class="nav-idx">03</span>Site Walk</a>
+      </nav>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-nav-list" aria-label="Mobile pages">
+          <a href="index.html"><span>Overview</span><span class="mono">01</span></a>
+          <a href="planner.html"><span>Garden Planner</span><span class="mono">02</span></a>
+          <a href="consultation.html"><span>Site Walk</span><span class="mono">03</span></a>
+        </nav>
+        <div class="mobile-theme-grid" role="group" aria-label="Mobile garden theme">
+          <button type="button" class="theme-btn" data-theme-pick="sage-meadow" aria-pressed="true"><span class="swatch-dot dot-meadow" aria-hidden="true"></span>Meadow</button>
+          <button type="button" class="theme-btn" data-theme-pick="terracotta-dry" aria-pressed="false"><span class="swatch-dot dot-terracotta" aria-hidden="true"></span>Clay</button>
+          <button type="button" class="theme-btn" data-theme-pick="night-garden" aria-pressed="false"><span class="swatch-dot dot-night" aria-hidden="true"></span>Night</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">03 / On-Site Landscape Walk</span>
+            <h1 class="section-title">Schedule an Architectural Site Walk</h1>
+          </div>
+          <p class="section-desc">Our principal landscape architect walks your lot, checks sun arcs and drainage grade, and reviews your native planting brief in person.</p>
+        </div>
+
+        <div class="tool-grid">
+          <div class="panel">
+            <span class="mono" style="color: var(--accent);">Pearl District Studio</span>
+            <h2 class="card-title" style="font-size:1.5rem;">Rowan &amp; Loam Design-Build</h2>
+            <p class="card-text">842 NW Flanders St, Portland, OR 97209<br>studio@rowanandloam.example · (503) 555-0168</p>
+            <div style="border-top:1px solid var(--border); padding-top:14px;">
+              <span class="control-label">Select Preferred Site Walk Window</span>
+              <div class="btn-group-2">
+                <button type="button" class="choice-btn" data-slot="Thu 9:30 AM" aria-pressed="true">Thu 9:30 AM<span class="choice-sub">Morning sun check</span></button>
+                <button type="button" class="choice-btn" data-slot="Fri 2:00 PM" aria-pressed="false">Fri 2:00 PM<span class="choice-sub">Afternoon light</span></button>
+                <button type="button" class="choice-btn" data-slot="Sat 10:00 AM" aria-pressed="false">Sat 10:00 AM<span class="choice-sub">Weekend walk</span></button>
+                <button type="button" class="choice-btn" data-slot="Tue 4:00 PM" aria-pressed="false">Tue 4:00 PM<span class="choice-sub">West exposure check</span></button>
+              </div>
+            </div>
+          </div>
+
+          <form id="siteWalkForm" class="panel panel-strong" novalidate>
+            <div id="carriedBriefBox" class="brief-box">Loading garden planner brief...</div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="walkName">Full Name *</label>
+                <input id="walkName" type="text" autocomplete="name" placeholder="Hannah Brooks" required>
+              </div>
+              <div class="field">
+                <label for="walkEmail">Email Address *</label>
+                <input id="walkEmail" type="email" autocomplete="email" placeholder="hannah@example.com" required>
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="walkNeighborhood">Neighborhood / City *</label>
+                <input id="walkNeighborhood" type="text" placeholder="Laurelhurst, Portland" required>
+              </div>
+              <div class="field">
+                <label for="walkAccess">Side-Yard Equipment Access</label>
+                <select id="walkAccess">
+                  <option value="Standard 36-in gate">Standard 36-in gate</option>
+                  <option value="Wide 48-in+ gate">Wide 48-in+ gate</option>
+                  <option value="Alley or driveway access">Alley or driveway access</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="walkNotes">Site Notes &amp; Existing Trees</label>
+              <textarea id="walkNotes" placeholder="Mention mature trees to preserve, drainage spots, or pets..."></textarea>
+            </div>
+            <div id="walkError" class="alert-err" role="alert" hidden></div>
+            <div id="walkSuccess" class="alert-ok" role="status" hidden></div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Site Walk Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Rowan &amp; Loam Landscape Architecture LLC. All rights reserved.</span>
+      <span class="mono">Portland · Hood River · Willamette Valley</span>
+    </div>
+  </footer>
+  <script src="assets/images_data.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sage-meadow">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garden Planner — Rowan & Loam</title>
+  <meta name="description" content="Rowan &amp; Loam — Ecological landscape architecture, basalt hardscaping, and Pacific Northwest native gardens in Portland, OR.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cousine:wght@400;700&family=Epilogue:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("rl_theme_v1");
+        if (t === "sage-meadow" || t === "terracotta-dry" || t === "night-garden") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="utility-strip">
+    <div class="container utility-inner">
+      <span class="zone-meta mono">USDA Zone 8b · Portland, OR · Design-Build</span>
+      <div class="theme-pills" role="group" aria-label="Garden color theme">
+        <button type="button" class="theme-btn" data-theme-pick="sage-meadow" aria-pressed="true"><span class="swatch-dot dot-meadow" aria-hidden="true"></span>Meadow</button>
+        <button type="button" class="theme-btn" data-theme-pick="terracotta-dry" aria-pressed="false"><span class="swatch-dot dot-terracotta" aria-hidden="true"></span>Terracotta</button>
+        <button type="button" class="theme-btn" data-theme-pick="night-garden" aria-pressed="false"><span class="swatch-dot dot-night" aria-hidden="true"></span>Nightshade</button>
+      </div>
+    </div>
+  </div>
+  <header class="main-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Rowan and Loam Home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-text">
+          <span class="brand-name">Rowan &amp; Loam</span>
+          <span class="brand-sub">Landscape Architecture · Native Grounds</span>
+        </span>
+      </a>
+      <nav class="page-nav" aria-label="Primary pages">
+        <a href="index.html"><span class="nav-idx">01</span>Overview</a>
+        <a href="planner.html" aria-current="page"><span class="nav-idx">02</span>Garden Planner</a>
+        <a href="consultation.html"><span class="nav-idx">03</span>Site Walk</a>
+      </nav>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-nav-list" aria-label="Mobile pages">
+          <a href="index.html"><span>Overview</span><span class="mono">01</span></a>
+          <a href="planner.html"><span>Garden Planner</span><span class="mono">02</span></a>
+          <a href="consultation.html"><span>Site Walk</span><span class="mono">03</span></a>
+        </nav>
+        <div class="mobile-theme-grid" role="group" aria-label="Mobile garden theme">
+          <button type="button" class="theme-btn" data-theme-pick="sage-meadow" aria-pressed="true"><span class="swatch-dot dot-meadow" aria-hidden="true"></span>Meadow</button>
+          <button type="button" class="theme-btn" data-theme-pick="terracotta-dry" aria-pressed="false"><span class="swatch-dot dot-terracotta" aria-hidden="true"></span>Clay</button>
+          <button type="button" class="theme-btn" data-theme-pick="night-garden" aria-pressed="false"><span class="swatch-dot dot-night" aria-hidden="true"></span>Night</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">02 / Interactive Garden Planner</span>
+            <h1 class="section-title">Native Plant &amp; Ecological Palette Finder</h1>
+          </div>
+          <p class="section-desc">Match your lot's sunlight, drainage, and watering goals to generate a Zone 8b native planting matrix and soil preparation spec.</p>
+        </div>
+
+        <div class="tool-grid">
+          <div class="panel">
+            <div>
+              <span class="control-label">1. Sunlight Exposure</span>
+              <div class="btn-group-3">
+                <button type="button" class="choice-btn" data-sun="sun" aria-pressed="false">Full Sun<span class="choice-sub">6+ hrs direct</span></button>
+                <button type="button" class="choice-btn" data-sun="part" aria-pressed="true">Part Shade<span class="choice-sub">3–6 hrs dappled</span></button>
+                <button type="button" class="choice-btn" data-sun="shade" aria-pressed="false">Deep Shade<span class="choice-sub">Under conifers</span></button>
+              </div>
+            </div>
+
+            <div>
+              <span class="control-label">2. Existing Soil Drainage</span>
+              <div class="btn-group-3">
+                <button type="button" class="choice-btn" data-soil="gravel" aria-pressed="false">Fast / Gravel<span class="choice-sub">Sandy or rocky</span></button>
+                <button type="button" class="choice-btn" data-soil="loam" aria-pressed="true">Balanced Loam<span class="choice-sub">Drains evenly</span></button>
+                <button type="button" class="choice-btn" data-soil="clay" aria-pressed="false">Heavy Clay<span class="choice-sub">Winter pooling</span></button>
+              </div>
+            </div>
+
+            <div>
+              <span class="control-label">3. Ecological Water Goal</span>
+              <div class="btn-group-3">
+                <button type="button" class="choice-btn" data-water="xeriscape" aria-pressed="false">Xeriscape<span class="choice-sub">Minimal summer water</span></button>
+                <button type="button" class="choice-btn" data-water="moderate" aria-pressed="true">Moderate Native<span class="choice-sub">Lush four-season</span></button>
+                <button type="button" class="choice-btn" data-water="raingarden" aria-pressed="false">Rain Garden<span class="choice-sub">Stormwater capture</span></button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="panel panel-strong" aria-live="polite">
+            <div style="display:flex; justify-content:space-between; align-items:baseline; gap:10px;">
+              <span class="mono" style="color: var(--accent);">Recommended 4-Species Matrix</span>
+              <span id="plantWaterSave" class="mono tabular" style="color: var(--success);">55% Less Water</span>
+            </div>
+            <div id="plantList" class="plant-list"></div>
+            <p id="soilNote" class="card-text" style="padding-top:10px; border-top:1px solid var(--border);"></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">Tool 02 / Design-Build Estimator</span>
+            <h2 class="section-title">Yard Scope &amp; Hardscape Estimator</h2>
+          </div>
+          <p class="section-desc">Configure lot area, grading slope, and stonework features to calculate an indicative design-build range and carry everything to your site walk.</p>
+        </div>
+
+        <div class="tool-grid">
+          <div class="panel">
+            <div>
+              <span class="control-label">1. Landscape Area</span>
+              <div class="btn-group-2">
+                <button type="button" class="choice-btn" data-area="600" aria-pressed="false"><span class="tabular">600 sq ft</span><span class="choice-sub">Urban courtyard</span></button>
+                <button type="button" class="choice-btn" data-area="1400" aria-pressed="true"><span class="tabular">1,400 sq ft</span><span class="choice-sub">Standard backyard</span></button>
+                <button type="button" class="choice-btn" data-area="2800" aria-pressed="false"><span class="tabular">2,800 sq ft</span><span class="choice-sub">Front + back full lot</span></button>
+                <button type="button" class="choice-btn" data-area="5000" aria-pressed="false"><span class="tabular">5,000 sq ft</span><span class="choice-sub">Hillside estate grounds</span></button>
+              </div>
+            </div>
+
+            <div>
+              <span class="control-label">2. Site Grading &amp; Elevation</span>
+              <div class="btn-group-3">
+                <button type="button" class="choice-btn" data-grade="level" aria-pressed="true">Level Lot<span class="choice-sub">1.0× base</span></button>
+                <button type="button" class="choice-btn" data-grade="slope" aria-pressed="false">Gentle Slope<span class="choice-sub">Regrading</span></button>
+                <button type="button" class="choice-btn" data-grade="terraced" aria-pressed="false">Terraced<span class="choice-sub">Basalt walls</span></button>
+              </div>
+            </div>
+
+            <div>
+              <span class="control-label">3. Hardscape &amp; Systems</span>
+              <div style="display:flex; flex-direction:column; gap:8px;">
+                <button type="button" class="addon-toggle" data-feature="patio" aria-pressed="true"><span>Honed Basalt Paver Patio</span><span class="mono tabular">+$11,500</span></button>
+                <button type="button" class="addon-toggle" data-feature="pergola" aria-pressed="false"><span>Western Red Cedar Pergola</span><span class="mono tabular">+$14,000</span></button>
+                <button type="button" class="addon-toggle" data-feature="raingarden" aria-pressed="true"><span>Dry Creek Rain Bioswale</span><span class="mono tabular">+$5,200</span></button>
+                <button type="button" class="addon-toggle" data-feature="lighting" aria-pressed="false"><span>Low-Voltage Brass Lighting</span><span class="mono tabular">+$4,800</span></button>
+                <button type="button" class="addon-toggle" data-feature="irrigation" aria-pressed="true"><span>Smart Drip Irrigation Zones</span><span class="mono tabular">+$3,900</span></button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="panel panel-strong" aria-live="polite">
+            <span class="mono" style="color: var(--accent);">Estimated Design-Build Range</span>
+            <div id="buildRange" class="big-figure tabular">$46,500 – $57,500</div>
+            <p id="buildSub" class="card-text">1,400 sq ft Backyard · Level Lot · Basalt Paver Patio + Dry Creek Rain Bioswale + Smart Drip Irrigation Zones</p>
+
+            <div class="metric-pair">
+              <div><span class="mono" style="color: var(--fg-muted); display:block;">Build Duration</span><strong id="buildWeeks" class="tabular" style="font-size:1.2rem;">9 Weeks</strong></div>
+              <div><span class="mono" style="color: var(--fg-muted); display:block;">Water Impact</span><strong id="buildWater" class="tabular" style="font-size:1.2rem; color: var(--success);">-63% Irrigation</strong></div>
+            </div>
+
+            <a id="bookWithPlanBtn" class="btn btn-primary" href="consultation.html" style="width:100%;">Book On-Site Walk with This Plan →</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Rowan &amp; Loam Landscape Architecture LLC. All rights reserved.</span>
+      <span class="mono">Portland · Hood River · Willamette Valley</span>
+    </div>
+  </footer>
+  <script src="assets/images_data.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

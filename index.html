@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="sage-meadow">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rowan & Loam — Landscape Architecture & Native Gardens</title>
+  <meta name="description" content="Rowan &amp; Loam — Ecological landscape architecture, basalt hardscaping, and Pacific Northwest native gardens in Portland, OR.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cousine:wght@400;700&family=Epilogue:wght@600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("rl_theme_v1");
+        if (t === "sage-meadow" || t === "terracotta-dry" || t === "night-garden") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="utility-strip">
+    <div class="container utility-inner">
+      <span class="zone-meta mono">USDA Zone 8b · Portland, OR · Design-Build</span>
+      <div class="theme-pills" role="group" aria-label="Garden color theme">
+        <button type="button" class="theme-btn" data-theme-pick="sage-meadow" aria-pressed="true"><span class="swatch-dot dot-meadow" aria-hidden="true"></span>Meadow</button>
+        <button type="button" class="theme-btn" data-theme-pick="terracotta-dry" aria-pressed="false"><span class="swatch-dot dot-terracotta" aria-hidden="true"></span>Terracotta</button>
+        <button type="button" class="theme-btn" data-theme-pick="night-garden" aria-pressed="false"><span class="swatch-dot dot-night" aria-hidden="true"></span>Nightshade</button>
+      </div>
+    </div>
+  </div>
+  <header class="main-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Rowan and Loam Home">
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-text">
+          <span class="brand-name">Rowan &amp; Loam</span>
+          <span class="brand-sub">Landscape Architecture · Native Grounds</span>
+        </span>
+      </a>
+      <nav class="page-nav" aria-label="Primary pages">
+        <a href="index.html" aria-current="page"><span class="nav-idx">01</span>Overview</a>
+        <a href="planner.html"><span class="nav-idx">02</span>Garden Planner</a>
+        <a href="consultation.html"><span class="nav-idx">03</span>Site Walk</a>
+      </nav>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-nav-list" aria-label="Mobile pages">
+          <a href="index.html"><span>Overview</span><span class="mono">01</span></a>
+          <a href="planner.html"><span>Garden Planner</span><span class="mono">02</span></a>
+          <a href="consultation.html"><span>Site Walk</span><span class="mono">03</span></a>
+        </nav>
+        <div class="mobile-theme-grid" role="group" aria-label="Mobile garden theme">
+          <button type="button" class="theme-btn" data-theme-pick="sage-meadow" aria-pressed="true"><span class="swatch-dot dot-meadow" aria-hidden="true"></span>Meadow</button>
+          <button type="button" class="theme-btn" data-theme-pick="terracotta-dry" aria-pressed="false"><span class="swatch-dot dot-terracotta" aria-hidden="true"></span>Clay</button>
+          <button type="button" class="theme-btn" data-theme-pick="night-garden" aria-pressed="false"><span class="swatch-dot dot-night" aria-hidden="true"></span>Night</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="badge-tag mono">01 / Ecological Landscape Design-Build</div>
+          <h1 class="hero-title">Resilient gardens built in basalt, cedar, and native perennials.</h1>
+          <p class="hero-lead">
+            Rowan &amp; Loam transforms urban Pacific Northwest lots into four-season ecological courtyards—combining dry-stacked stonework, stormwater bioswales, and low-water native planting.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="planner.html">Open Native Garden Planner</a>
+            <a class="btn btn-secondary" href="consultation.html">Book On-Site Walk</a>
+          </div>
+          <div class="eco-strip">
+            <div class="eco-cell"><span class="eco-num tabular">-64%</span><span class="eco-lbl">Average summer irrigation</span></div>
+            <div class="eco-cell"><span class="eco-num tabular">118</span><span class="eco-lbl">Willamette Valley grounds</span></div>
+            <div class="eco-cell"><span class="eco-num tabular">5-Yr</span><span class="eco-lbl">Hardscape &amp; stone warranty</span></div>
+          </div>
+        </div>
+        <figure class="hero-frame">
+          <img data-img="hero_courtyard" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="1040" height="780" alt="Pacific Northwest residential courtyard with honed basalt stepping stones, red cedar fence, native ferns, and Japanese maple">
+          <figcaption class="mono"><span>Laurelhurst Courtyard · Portland</span><span>Zone 8b · 1,450 sq ft</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">Core Landscape Disciplines</span>
+            <h2 class="section-title">Crafted for rain, shade, and decades of patina.</h2>
+          </div>
+          <p class="section-desc">Every project pairs structural stonework and western red cedar carpentry with locally sourced native nursery stock.</p>
+        </div>
+        <div class="cards-3">
+          <article class="card">
+            <img data-img="patio_pergola" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="920" height="690" alt="Charcoal basalt patio with custom western red cedar pergola and low fire pit">
+            <div class="card-body">
+              <span class="mono" style="color: var(--accent);">Hardscape &amp; Timber</span>
+              <h3 class="card-title">Basalt Terraces &amp; Cedar Pergolas</h3>
+              <p class="card-text">Permeable stone paving, custom mortised timber shade structures, and integrated concrete fire hearths engineered for year-round outdoor hosting.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img data-img="stone_pathway" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="920" height="690" alt="Dry-stacked basalt retaining wall with river rock rainwater bioswale and native perennials">
+            <div class="card-body">
+              <span class="mono" style="color: var(--accent);">Stormwater Ecology</span>
+              <h3 class="card-title">Rain Gardens &amp; Retaining Walls</h3>
+              <p class="card-text">Dry-stacked basalt slope terracing paired with river-cobble bioswales that capture roof runoff naturally and feed deep-rooted sedges.</p>
+            </div>
+          </article>
+          <article class="card">
+            <img data-img="garden_plan" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="920" height="690" alt="Landscape material board showing basalt paver, cedar block, river pebbles, bronze light, and fern sprigs">
+            <div class="card-body">
+              <span class="mono" style="color: var(--accent);">Material Specification</span>
+              <h3 class="card-title">Honest Stone, Bronze &amp; Native Flora</h3>
+              <p class="card-text">Every commission begins with physical basalt, timber, and low-voltage bronze lighting samples alongside a custom 4-season bloom ledger.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="mono" style="color: var(--accent);">Four-Season Rhythm</span>
+            <h2 class="section-title">Designed to look composed in January and July.</h2>
+          </div>
+        </div>
+        <div class="seasons-grid">
+          <div class="season-box">
+            <span class="mono" style="color: var(--accent);">Spring · Mar–May</span>
+            <h3>Currant &amp; Camas Flush</h3>
+            <p>Red flowering currant, bleeding heart, and camas bulbs awaken early native pollinators across fresh composted beds.</p>
+          </div>
+          <div class="season-box">
+            <span class="mono" style="color: var(--accent);">Summer · Jun–Aug</span>
+            <h3>Dry-Heat Resilience</h3>
+            <p>Deep-rooted lavender, oat grass, and drip-zoned perennials hold structure through dry 95°F stretches without turf waste.</p>
+          </div>
+          <div class="season-box">
+            <span class="mono" style="color: var(--accent);">Autumn · Sep–Nov</span>
+            <h3>Maple &amp; Seedhead Form</h3>
+            <p>Vine maple canopy turns amber above ornamental grass plumes while rain gardens absorb the first October storms.</p>
+          </div>
+          <div class="season-box">
+            <span class="mono" style="color: var(--accent);">Winter · Dec–Feb</span>
+            <h3>Architectural Bone</h3>
+            <p>Wet charcoal basalt, evergreen sword ferns, salal, and warm 2700K bronze path lights keep the garden luminous in winter rain.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Rowan &amp; Loam Landscape Architecture LLC. All rights reserved.</span>
+      <span class="mono">Portland · Hood River · Willamette Valley</span>
+    </div>
+  </footer>
+  <script src="assets/images_data.js"></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
